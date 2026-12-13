@@ -1,0 +1,32 @@
+/* Lantern Tide page frame: the game canvas centred on a deep-water backdrop. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(1200px 700px at 50% 30%, #16404f 0%, #081c26 70%);
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  display: block;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#caption {
+  color: rgba(220, 240, 240, 0.75);
+  font-size: 15px;
+  margin: 0;
+  text-align: center;
+  max-width: 900px;
+}
